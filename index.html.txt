@@ -1,0 +1,16 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Visiting Cards</title>
+</head>
+<body>
+
+    <a href="sakeer.html">Sakeer</a>
+	<a href="irshadtk.html">Irshadtk</a>
+	<a href="shabir.html">Shabir Ali</a>
+
+</body>
+</html>
