@@ -298,4 +298,254 @@ body{background:linear-gradient(180deg,#eaf3fc 0%,#f5f9fd 100%);color:#132d57}
   width:100% !important;
   height:165px !important;
   object-fit:contain !important;
+ display:block !important;
+  background:#fff !important;
+  border-radius:10px !important;
+}
+.brand-photos .brand-photo-card span{display:none !important}
+.brand-photos .brand-photo-card::before,
+.brand-photos .brand-photo-card::after{content:none !important;display:none !important}
 
+/* Bottom banner: integrate directly into the card surface, no poster frame */
+.footer{
+  margin:8px 0 12px!important;
+  padding:0!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  overflow:visible!important;
+}
+.footer:before{display:none!important}
+.footer img{
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  height:auto!important;
+  margin:0 auto!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+
+
+.blank-product-row .product-filled{overflow:hidden;display:flex;align-items:center;justify-content:center;padding:10px;background:#fff}
+.blank-product-row .product-filled .blank-slot-inner{width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:transparent}
+.blank-product-row .product-filled img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;}
+</style>
+<style>
+/* Tighten the Brand Stories section and align logo cards evenly */
+.brand-photos{
+  display:grid !important;
+  grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+  gap:10px !important;
+  align-items:stretch !important;
+  margin-top:12px !important;
+}
+.brand-photos .brand-photo-card{
+  min-height:140px !important;
+  height:150px !important;
+  padding:6px !important;
+  margin:0 !important;
+  border-radius:14px !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  overflow:hidden !important;
+  background:#fff !important;
+  box-sizing:border-box !important;
+}
+.brand-photos .brand-photo-card img{
+  width:100% !important;
+  height:132px !important;
+  max-height:132px !important;
+  object-fit:contain !important;
+  display:block !important;
+  margin:0 auto !important;
+}
+.brand-photos .brand-photo-card span{display:none !important}
+.brand-photos .brand-photo-card::before,
+.brand-photos .brand-photo-card::after{content:none !important;display:none !important}
+
+/* Bottom banner: integrate directly into the card surface, no poster frame */
+.footer{
+  margin:8px 0 12px!important;
+  padding:0!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  overflow:visible!important;
+}
+.footer:before{display:none!important}
+.footer img{
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  height:auto!important;
+  margin:0 auto!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+
+
+.blank-product-row .product-filled{overflow:hidden;display:flex;align-items:center;justify-content:center;padding:10px;background:#fff}
+.blank-product-row .product-filled .blank-slot-inner{width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:transparent}
+.blank-product-row .product-filled img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;}
+</style>
+<style>
+/* Refine only the top banner and the immediately following hero panel */
+.topbar{
+  background:linear-gradient(135deg,#f8fbff 0%,#eaf2ff 55%,#f5faff 100%) !important;
+  border:1px solid #d4e2f5 !important;
+  border-top:0 !important;
+  border-radius:0 0 24px 24px !important;
+  box-shadow:0 6px 18px rgba(18,63,154,.08) !important;
+  margin-bottom:12px !important;
+}
+.topbar:before{
+  background:linear-gradient(120deg,transparent 0 14%,rgba(18,63,154,.035) 14.2% 14.8%,transparent 15% 84%,rgba(18,63,154,.035) 84.2% 84.8%,transparent 85%) !important;
+}
+.share-top{
+  background:#fff !important;
+  color:#123f9a !important;
+  border:1px solid #c9d9ef !important;
+  box-shadow:0 2px 8px rgba(18,63,154,.08) !important;
+}
+.hero{
+  background:linear-gradient(135deg,#f8fbff 0%,#edf4ff 100%) !important;
+  border:1px solid #d4e2f5 !important;
+  border-radius:24px !important;
+  box-shadow:0 6px 20px rgba(18,63,154,.07) !important;
+}
+.hero:before{background:#dce9fb !important;}
+
+/* Bottom banner: integrate directly into the card surface, no poster frame */
+.footer{
+  margin:8px 0 12px!important;
+  padding:0!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  overflow:visible!important;
+}
+.footer:before{display:none!important}
+.footer img{
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  height:auto!important;
+  margin:0 auto!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+
+
+.blank-product-row .product-filled{overflow:hidden;display:flex;align-items:center;justify-content:center;padding:10px;background:#fff}
+.blank-product-row .product-filled .blank-slot-inner{width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:transparent}
+.blank-product-row .product-filled img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;}
+</style>
+<style>
+/* Top banner blended into the same card language as the profile and content sections */
+.topbar{
+  box-sizing:border-box!important;
+  background:linear-gradient(145deg,#ffffff 0%,#f3f9ff 100%)!important;
+  border:1px solid #c7dced!important;
+  border-radius:28px!important;
+  box-shadow:0 8px 25px rgba(18,63,154,.06)!important;
+  margin:0 0 14px!important;
+  padding:12px!important;
+  min-height:0!important;
+  overflow:hidden!important;
+}
+.topbar:before{content:none!important;display:none!important}
+.topbar .bab-compact-banner{
+  display:block!important;width:100%!important;max-width:100%!important;
+  height:auto!important;aspect-ratio:auto!important;object-fit:contain!important;
+  object-position:center!important;margin:0 auto!important;
+  border:0!important;border-radius:16px!important;
+}
+.page{padding-top:0!important}
+@media(max-width:420px){.topbar{margin:0 0 12px!important;padding:9px!important;border-radius:22px!important}.topbar .bab-compact-banner{border-radius:13px!important}}
+
+/* Bottom banner: integrate directly into the card surface, no poster frame */
+.footer{
+  margin:8px 0 12px!important;
+  padding:0!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  overflow:visible!important;
+}
+.footer:before{display:none!important}
+.footer img{
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  height:auto!important;
+  margin:0 auto!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+
+
+.blank-product-row .product-filled{overflow:hidden;display:flex;align-items:center;justify-content:center;padding:10px;background:#fff}
+.blank-product-row .product-filled .blank-slot-inner{width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:transparent}
+.blank-product-row .product-filled img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;}
+</style>
+<style>
+/* Product section only: clean cutout presentation and clear captions */
+.product-row .product{display:flex;flex-direction:column;align-items:stretch;background:#fff;border-radius:15px;overflow:hidden;min-height:220px;}
+.product-row .product img{height:170px;object-fit:contain;object-position:center;background:transparent;padding:8px;box-sizing:border-box;}
+.product-row .product-name{font-size:12px;line-height:1.35;font-weight:800;text-align:center;color:#123f83;padding:8px 10px 12px;min-height:34px;background:#fff;}
+</style>
+<style>
+/* Product section only: enlarge cards and allow complete product names to wrap clearly */
+.blank-product-row .product-filled{
+  width:230px !important;
+  min-width:230px !important;
+  height:auto !important;
+  min-height:360px;
+  overflow:visible !important;
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  justify-content:flex-start;
+  padding:10px !important;
+  box-sizing:border-box;
+}
+.blank-product-row .product-filled .blank-slot-inner{
+  height:260px !important;
+  min-height:260px !important;
+  flex:0 0 260px;
+}
+.blank-product-row .product-filled img{
+  width:100% !important;
+  height:260px !important;
+  object-fit:contain !important;
+  object-position:center !important;
+}
+.blank-product-row .product-filled .product-name{
+  display:block !important;
+  width:100%;
+  box-sizing:border-box;
+  font-size:14px !important;
+  line-height:1.4 !important;
+  font-weight:800;
+  text-align:center;
+  color:#123f83;
+  white-space:normal !important;
+  overflow-wrap:anywhere;
+  word-break:normal;
+  padding:12px 8px 14px !important;
+  min-height:0 !important;
+  height:auto !important;
+  background:#fff;
+}
+</style>
+</head>
